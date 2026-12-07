@@ -3,16 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact AppVexa Solutions — Phone, Email &amp; Address</title>
-<meta name="description" content="Contact AppVexa Solutions: call +44 7366 984810, email MynthoraLtd23@gmail.com, or send a message about your website, app or SEO project. Registered address in London.">
+<title>Contact AppVexa Solutions | Phone, Email &amp; Address</title>
+<meta name="description" content="Contact AppVexa Solutions: call +44 7366 984810, email MynthoraLtd23@gmail.com, or send a message about your website, app or SEO project.">
 <link rel="canonical" href="https://appvexasolutions.vercel.app/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact AppVexa Solutions">
-<meta property="og:description" content="Call +44 7366 984810 or email MynthoraLtd23@gmail.com — tell us about your website, app or SEO project.">
+<meta property="og:description" content="Call +44 7366 984810 or email MynthoraLtd23@gmail.com. Tell us about your website, app or SEO project.">
 <meta property="og:url" content="https://appvexasolutions.vercel.app/contact.html">
 <meta property="og:image" content="https://appvexasolutions.vercel.app/assets/hero.webp">
 <meta property="og:site_name" content="AppVexa Solutions">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact AppVexa Solutions">
+<meta name="twitter:description" content="Call +44 7366 984810 or email MynthoraLtd23@gmail.com. Tell us about your website, app or SEO project.">
 <link rel="icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" href="assets/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,6 +52,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
         <li><a href="contact.html" class="active">Contact</a></li>
         <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
       </ul>
@@ -62,7 +65,7 @@
     <div class="container">
       <span class="eyebrow">Contact Us</span>
       <h1>Let's talk about your project</h1>
-      <p>Tell us about your business and what you need. Call us, email us, or send a message through the form — we will get back to you with clear next steps.</p>
+      <p>Tell us about your business and what you need. Call us, email us, or send a message through the form, and we will get back to you with clear next steps.</p>
     </div>
   </section>
 
@@ -85,7 +88,7 @@
         </div>
         <div class="contact-card">
           <h3>What happens next?</h3>
-          <p>We read every message, then reply with honest advice and clear next steps — usually a short call or email to understand your project better. There is no obligation.</p>
+          <p>We read every message, then reply with honest advice and clear next steps, usually a short call or email to understand your project better. There is no obligation.</p>
         </div>
       </div>
 
@@ -156,7 +159,7 @@
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 AppVexa Solutions. All rights reserved.</p>
-      <p><a href="index.html">Home</a> &middot; <a href="services.html">Services</a> &middot; <a href="about.html">About</a> &middot; <a href="contact.html">Contact</a></p>
+      <p><a href="index.html">Home</a> &middot; <a href="services.html">Services</a> &middot; <a href="about.html">About</a> &middot; <a href="faq.html">FAQ</a> &middot; <a href="contact.html">Contact</a></p>
     </div>
   </div>
 </footer>
@@ -167,7 +170,7 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
   var email = document.getElementById('email').value.trim();
   var service = document.getElementById('service').value;
   var message = document.getElementById('message').value.trim();
-  var subject = 'New enquiry — ' + service + ' — ' + name;
+  var subject = 'New enquiry: ' + service + ', ' + name;
   var body = 'Name: ' + name + '\nEmail: ' + email + '\nService: ' + service + '\n\n' + message;
   window.location.href = 'mailto:MynthoraLtd23@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 });
