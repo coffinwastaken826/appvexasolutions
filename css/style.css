@@ -194,7 +194,7 @@ body{padding-top:96px}
   .logo-mark{width:32px;height:32px;font-size:1rem}
   .burger{display:flex;margin-left:auto}
   .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 44px rgba(11,18,38,.18);flex-direction:column;align-items:stretch;padding:10px;gap:2px}
-  .nav-links a{padding:12px 14px;border-radius:12px}
+  .nav-links a{display:block;padding:12px 14px;border-radius:12px}
   .nav-links a:not(.nav-cta).active{background:transparent;color:var(--ink)}
   .nav-links a:not(.nav-cta):hover{background:transparent;color:var(--ink)}
   .nav-links .nav-cta{text-align:center;margin:6px 0 2px;padding:13px 18px}
