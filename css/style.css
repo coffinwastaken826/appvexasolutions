@@ -293,6 +293,7 @@ body{padding-top:96px}
 .field-label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px}
 .field-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .char-count{font-size:.85rem;color:var(--grey);flex:none}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:rgba(16,185,129,.6)}
 .pill-group{display:flex;flex-wrap:wrap;gap:10px}
 .pill{padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:#0B1226;color:var(--ink);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:border-color .2s ease,background .2s ease,color .2s ease}
 .pill:hover{border-color:#10B981}
@@ -300,6 +301,7 @@ body{padding-top:96px}
 .field select.error{border-color:#F87171}
 .field-error{display:none;color:#F87171;font-size:.88rem;margin-top:6px}
 .field-error.show{display:block}
-.consent-box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+.consent-box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px;transition:border-color .2s ease}
+.consent-box:hover{border-color:rgba(16,185,129,.4)}
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;cursor:pointer}
 .consent input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#10B981}
