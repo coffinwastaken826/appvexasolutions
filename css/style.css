@@ -34,7 +34,7 @@ p{color:var(--grey)}
 .grad-text{background:linear-gradient(90deg,#6EE7B7,#34D399);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* ---------- floating pill header ---------- */
-.site-header{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1180px,calc(100% - 32px));background:transparent;border:1px solid rgba(255,255,255,.10);border-radius:999px}
+.site-header{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1180px,calc(100% - 32px));background:rgba(11,18,38,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.10);border-radius:999px}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 10px 0 22px}
 body{padding-top:96px}
 [id]{scroll-margin-top:110px}
