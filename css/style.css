@@ -258,3 +258,30 @@ body{padding-top:96px}
 @media (max-width:720px){.blog-grid{grid-template-columns:1fr}}
 
 @media (max-width:900px){body{background-attachment:scroll}}
+
+/* ---------- hover effects ---------- */
+.blog-card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.blog-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#059669}
+.blog-card img{transition:transform .3s ease}
+.blog-card:hover img{transform:scale(1.03)}
+.blog-card .link{transition:color .2s ease}
+.blog-card:hover .link{color:#6EE7B7}
+.step{border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(16,185,129,.5)}
+.why-item{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.why-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(16,185,129,.6)}
+.contact-card{transition:border-color .2s ease,box-shadow .2s ease}
+.contact-card:hover{border-color:rgba(16,185,129,.6);box-shadow:var(--shadow)}
+.faq-list summary{transition:background .2s ease}
+.faq-list summary:hover{background:rgba(16,185,129,.07)}
+.faq-list details{transition:border-color .2s ease,box-shadow .2s ease}
+.faq-list details:hover{border-color:rgba(16,185,129,.6)}
+.split img,.service-detail img,.hero-media img,.post img.featured-img{transition:transform .3s ease}
+.split img:hover,.service-detail img:hover,.hero-media img:hover,.post img.featured-img:hover{transform:scale(1.02)}
+.hero-badge{transition:transform .2s ease}
+.hero-badge:hover{transform:translateY(-3px)}
+.cta-band{transition:box-shadow .25s ease}
+.cta-band:hover{box-shadow:0 20px 44px rgba(0,0,0,.35)}
+.service-card .icon,.service-detail .icon{transition:transform .2s ease}
+.service-card:hover .icon,.service-detail:hover .icon{transform:scale(1.08)}
+@media (prefers-reduced-motion:reduce){.service-card:hover,.blog-card:hover,.step:hover,.why-item:hover,.contact-card:hover,.hero-badge:hover,.btn:hover,.float-btn:hover{transform:none}.blog-card:hover img,.split img:hover,.service-detail img:hover,.hero-media img:hover,.post img.featured-img:hover{transform:none}}
