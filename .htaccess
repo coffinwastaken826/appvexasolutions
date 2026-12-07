@@ -1,0 +1,28 @@
+# AppVexa Solutions - Apache config for Hostinger (and any Apache host)
+# Gives the site the same clean, extensionless URLs it has on Vercel
+# (Vercel does this with cleanUrls in vercel.json; Apache needs this file).
+
+RewriteEngine On
+
+# 1. Redirect /index.html to / (the homepage)
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+
+# 2. Redirect /page.html to /page (keeps one canonical URL, avoids duplicates)
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 3. Serve extensionless URLs from their .html file, e.g. /blog -> blog.html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# 4. Cache static assets in browsers (safe: guarded by IfModule)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
