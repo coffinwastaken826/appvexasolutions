@@ -1,0 +1,17 @@
+# AppVexa Solutions
+> Digital services agency in London: website development, web designing, SEO, app development, UI/UX design and website maintenance.
+> Contact: appvexasolutions@gmail.com | +44 7366 981660 | Unit A1898, SIU Office, 4-6 Greatorex Street, London E1 5NF, United Kingdom
+
+## Pages
+- [Home](https://appvexasolutions.vercel.app/): Digital services agency overview
+- [Services](https://appvexasolutions.vercel.app/services): All six services
+- [Website Development](https://appvexasolutions.vercel.app/website-development)
+- [Web Designing](https://appvexasolutions.vercel.app/web-design)
+- [SEO Services](https://appvexasolutions.vercel.app/seo-services)
+- [App Development](https://appvexasolutions.vercel.app/app-development)
+- [UI/UX Design](https://appvexasolutions.vercel.app/ui-ux-design)
+- [Website Maintenance](https://appvexasolutions.vercel.app/website-maintenance)
+- [About](https://appvexasolutions.vercel.app/about)
+- [Contact](https://appvexasolutions.vercel.app/contact)
+- [FAQ](https://appvexasolutions.vercel.app/faq)
+- [Blog](https://appvexasolutions.vercel.app/blog): 30 posts, five per service, covering SEO and AEO

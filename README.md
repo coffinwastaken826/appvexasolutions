@@ -13,8 +13,8 @@ Professional website for AppVexa Solutions, a digital services agency.
 
 ## Contact
 
-- Phone: +44 7366 984810
-- Email: MynthoraLtd23@gmail.com
+- Phone: +44 7366 981660
+- Email: appvexasolutions@gmail.com
 - Registered address: Unit A1898, SIU Office, 4-6 Greatorex Street, London E1 5NF, United Kingdom
 
 ## Pages
