@@ -218,14 +218,14 @@ body{padding-top:96px}
 .float-btn svg{width:30px;height:30px;display:block}
 .float-wa{right:20px;background:#25D366;animation:wa-pulse 2.4s ease-out infinite}
 .float-wa:hover{box-shadow:0 12px 30px rgba(37,211,102,.45)}
-.float-gmail{left:20px;background:#fff;border:1px solid var(--line)}
+.float-gmail{right:20px;bottom:88px;background:#fff;border:1px solid var(--line)}
 .float-gmail svg{width:28px;height:28px}
 @keyframes wa-pulse{0%{box-shadow:0 8px 24px rgba(11,18,38,.22),0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 8px 24px rgba(11,18,38,.22),0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 8px 24px rgba(11,18,38,.22),0 0 0 0 rgba(37,211,102,0)}}
 @media (prefers-reduced-motion:reduce){.float-wa{animation:none}}
 @media (max-width:720px){
   .float-btn{width:52px;height:52px;bottom:16px}
   .float-wa{right:16px}
-  .float-gmail{left:16px}
+  .float-gmail{right:16px;bottom:80px}
   .float-btn svg{width:28px;height:28px}
   .float-gmail svg{width:26px;height:26px}
   .site-footer{padding-bottom:84px}
